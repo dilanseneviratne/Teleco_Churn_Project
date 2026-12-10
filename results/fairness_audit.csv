@@ -1,0 +1,5 @@
+Attribute,Group,n,Actual churn rate,Predicted churn rate,Recall,Precision
+gender,Female,741,0.263,0.386,0.79,0.538
+gender,Male,668,0.266,0.361,0.798,0.589
+SeniorCitizen,No,1173,0.232,0.338,0.779,0.535
+SeniorCitizen,Yes,236,0.428,0.555,0.832,0.641
