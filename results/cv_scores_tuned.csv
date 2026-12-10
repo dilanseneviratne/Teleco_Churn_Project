@@ -1,0 +1,4 @@
+,f1 (mean±sd),roc_auc (mean±sd),recall (mean±sd)
+KNN,0.592 ± 0.024,0.827 ± 0.014,0.578 ± 0.026
+Logistic Regression,0.622 ± 0.019,0.840 ± 0.012,0.800 ± 0.024
+Random Forest,0.628 ± 0.019,0.840 ± 0.015,0.741 ± 0.024
